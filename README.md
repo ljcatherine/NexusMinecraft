@@ -1,17 +1,17 @@
 <div align="center">
 
-<img src="assets/nexus-icon.svg" width="112" alt="Nexus Orbit N icon">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/hero-light.svg">
+  <img src="assets/readme/hero-light.svg" alt="Nexus Minecraft: A private control room for your Minecraft servers · React, FastAPI">
+</picture>
 
 # Nexus Minecraft
 
+[![Frontend](https://img.shields.io/badge/frontend-React%20%C2%B7%20TypeScript-0B1430?style=flat-square&logo=react&logoColor=9CBCFF&labelColor=070C18)](frontend) [![Backend](https://img.shields.io/badge/backend-FastAPI-0B1430?style=flat-square&logo=fastapi&logoColor=7CE8CA&labelColor=070C18)](panel) [![Host](https://img.shields.io/badge/host-Debian-0B1430?style=flat-square&logo=debian&logoColor=E9EDF7&labelColor=070C18)](deploy) [![Access](https://img.shields.io/badge/access-Cloudflare%20Access-0B1430?style=flat-square&logo=cloudflare&logoColor=F38020&labelColor=070C18)](docs/CLOUDFLARE.md) [![Nexus](https://img.shields.io/badge/part%20of-Nexus-0B1430?style=flat-square&labelColor=070C18)](https://github.com/ljcatherine/Nexus)
+
 **A private control room for your Minecraft servers.**<br>
 Status, live console, players, files, backups and host health for existing systemd Minecraft services, in a React panel with a FastAPI backend. Part of the [Nexus](https://github.com/ljcatherine/Nexus) ecosystem.
-
-[![Frontend](https://img.shields.io/badge/frontend-React%20%C2%B7%20TypeScript-0B1430?style=flat-square&logo=react&logoColor=9CBCFF&labelColor=070C18)](frontend)
-[![Backend](https://img.shields.io/badge/backend-FastAPI-0B1430?style=flat-square&logo=fastapi&logoColor=7CE8CA&labelColor=070C18)](panel)
-[![Host](https://img.shields.io/badge/host-Debian-0B1430?style=flat-square&logo=debian&logoColor=E9EDF7&labelColor=070C18)](deploy)
-[![Access](https://img.shields.io/badge/access-Cloudflare%20Access-0B1430?style=flat-square&logo=cloudflare&logoColor=F38020&labelColor=070C18)](docs/CLOUDFLARE.md)
-[![Nexus](https://img.shields.io/badge/part%20of-Nexus-0B1430?style=flat-square&labelColor=070C18)](https://github.com/ljcatherine/Nexus)
 
 [Install](#install) ·
 [Publish with Cloudflare](docs/CLOUDFLARE.md) ·
@@ -23,6 +23,19 @@ Status, live console, players, files, backups and host health for existing syste
 </div>
 
 ---
+
+## Highlights
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/highlights-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/highlights-light.svg">
+  <img src="assets/readme/highlights-light.svg" alt="Nexus Minecraft at a glance: 9 pages; 3 extension sources; 0 made-up numbers; Checksum verified downloads.">
+</picture>
+
+- **9 pages:** Dashboard, Servers, Console, Players, Files, Backups, Extensions, Diagnostics and Accounts.
+- **3 extension sources:** Modrinth, Hangar and SpigotMC, filtered to your server software and version.
+- **No made-up statistics:** anything the panel can't measure reads "Unavailable".
+- **Checksum-verified** plugin and mod downloads.
 
 ## What it does
 
