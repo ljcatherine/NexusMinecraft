@@ -55,16 +55,11 @@ The existing systemd services stay the source of truth. The panel never replaces
 
 ## How it's reached
 
-```mermaid
-flowchart LR
-    B["🌐 Browser"] --> A["Cloudflare Access<br/>Nexus sign-in"]
-    A --> W["nexus-gateway Worker<br/>panel hostname only"]
-    W --> T["cloudflared tunnel"]
-    T --> G["Nexus gateway :8787"]
-    G --> P["Nexus Minecraft :8080<br/>own login, CSRF, sessions"]
-    P --> S["systemd units<br/>mc-vanilla · mc-skyfactory"]
-    P --> R["RCON on loopback<br/>:25575 · :25576"]
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme/architecture-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/readme/architecture-light.svg">
+  <img src="assets/readme/architecture-light.svg" alt="A browser signs in through Cloudflare Access, then reaches the nexus-gateway Worker for the panel hostname only. A cloudflared tunnel carries it to the Nexus gateway on port 8787, which forwards to Nexus Minecraft on port 8080. The panel runs the systemd units mc-vanilla and mc-skyfactory and talks to RCON on loopback ports 25575 and 25576.">
+</picture>
 
 The panel binds to loopback and has its own login, but it's never exposed directly. It's published on its own hostname through the [Nexus gateway and Worker](https://github.com/ljcatherine/NexusBackend), behind Cloudflare Access, so a visitor must pass Access, the Worker's owner check, the gateway's verification and then the panel's own sign-in. See [Publish with Cloudflare](docs/CLOUDFLARE.md).
 
